@@ -116,7 +116,7 @@ $("submit").onclick=async()=>{const e=emptyTasks();if(e.n&&!confirm(e.n+(e.n===1
 const _hv=k=>{const e=document.querySelector('.g[data-k="'+k+'"]');return e?e.value:""};
 function tShow(p){let n=0,t=0;for(const k in KEY){if(k.replace(/_[^_]+$/,"")!==p)continue;const el=document.querySelector('.g[data-k="'+k+'"]');if(!el)continue;t++;const ok=okv(k,el.value);if(ok)n++;
  el.classList.remove("right","wrong");el.classList.add(ok?"right":"wrong");el.disabled=true;let m=el.nextElementSibling&&el.nextElementSibling.classList.contains("tans")?el.nextElementSibling:null;
- if(!ok&&!m){m=document.createElement("span");m.className="tans";m.style.cssText="color:#15803d;font-weight:600;margin:0 6px";m.textContent="✓ "+KEY[k][0];el.after(m)}}
+ if(!ok&&!m&&typeof TEACH!=="undefined"&&TEACH){m=document.createElement("span");m.className="tans";m.style.cssText="color:#15803d;font-weight:600;margin:0 6px";m.textContent="✓ "+KEY[k][0];el.after(m)}}
  const r=document.getElementById("r_"+p);if(r)r.textContent=n+" / "+t;const b=document.getElementById("tb_"+p);if(b){b.disabled=true;b.textContent="Checked";b.style.opacity=".55"}
  const w=document.getElementById("tw_"+p);if(w)w.textContent="🔒 Done — answers are locked."}
 const _arm={};function tChk(p){if(_hv("lock_"+p)==="1")return;const b=document.getElementById("tb_"+p);
