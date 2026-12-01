@@ -16,7 +16,8 @@ h1{font-size:28px;line-height:1.2;margin:6px 0 8px}h2{font-size:20px;margin:0 0 
 .pin{position:absolute;top:-30px;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap;transition:left 1.2s cubic-bezier(.2,.8,.2,1)}
 .pin.now{color:#1d2433}.pin.now:after{content:"";display:block;width:3px;height:22px;background:#1d2433;margin:2px auto 0;border-radius:2px}
 .pin.goal{color:#7a3fd1}.pin.goal:after{content:"";display:block;width:0;height:22px;border-left:3px dashed #7a3fd1;margin:2px auto 0}
-.pin.old{color:#9aa4bb;font-weight:600}.pin.old:after{content:"";display:block;width:2px;height:22px;background:#c5cbe0;margin:2px auto 0}
+.dot{position:absolute;top:50%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;border:2px solid #9aa4bb}
+.path{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13px;color:#4a5570;margin:4px 0 14px}.path b{color:#1d2433}.path i{font-style:normal;color:#9aa4bb}
 .sk{display:grid;grid-template-columns:150px 1fr 48px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
 .bar{height:9px;border-radius:99px;background:#eef1f7;overflow:hidden}.bar i{display:block;height:100%;border-radius:99px;transition:width 1.2s}
 /* speed */
@@ -54,7 +55,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="card"><h2>Where you are now</h2>
 <div class="scale"><div class="fill" data-w="13.3" style="width:0"></div>
 <div class="pin now" style="left:13.3%">You · A2+</div><div class="pin goal" style="left:33.3%">Goal · B1</div></div>
-<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div><div class="path">Now 30.11 <b>A2+</b></div>
 <h3>By skill</h3><div class="sk"><span>Prepared speaking / writing</span><div class="bar"><i data-w="21.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="18.3" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="10.0" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div><div class="sk"><span>Spontaneous speaking (Q&A)</span><div class="bar"><i data-w="6.7" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div><div class="sk"><span>Pronunciation</span><div class="bar"><i data-w="11.7" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div>
 <p class="muted">AI estimate from the lesson recording (CEFR descriptors), checked by your teacher. Grey marks will show your earlier lessons, so you can see the line move.</p></div>
 
@@ -84,7 +85,7 @@ footer{text-align:center;color:#8a93a8;font-size:13px;margin-top:34px}
 <div class="card"><h2>Де ви зараз</h2>
 <div class="scale"><div class="fill" data-w="13.3" style="width:0"></div>
 <div class="pin now" style="left:13.3%">Ви · A2+</div><div class="pin goal" style="left:33.3%">Мета · B1</div></div>
-<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div>
+<div class="ticks"><span>A2</span><span>A2+</span><span>B1</span><span>B1+</span><span>B2</span><span>B2+</span><span>C1</span></div><div class="path">Now 30.11 <b>A2+</b></div>
 <h3>За навичками</h3><div class="sk"><span>Prepared speaking / writing</span><div class="bar"><i data-w="21.7" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Vocabulary</span><div class="bar"><i data-w="18.3" style="width:0;background:#ff9a6b"></i></div><b>A2+</b></div><div class="sk"><span>Grammar accuracy</span><div class="bar"><i data-w="10.0" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div><div class="sk"><span>Spontaneous speaking (Q&A)</span><div class="bar"><i data-w="6.7" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div><div class="sk"><span>Pronunciation</span><div class="bar"><i data-w="11.7" style="width:0;background:#ff9a6b"></i></div><b>A2</b></div>
 <p class="muted">Оцінка рівня за шкалою CEFR (A2 → B1 → B2…), зроблена ШІ за записом уроку і перевірена викладачем. Підготовлене мовлення (текст, який ви написали заздалегідь) у вас вже A2+, а спонтанне (відповіді на запитання) — поки A2. Сірі позначки з’являтимуться після наступних уроків, і ви побачите, як рухається лінія.</p></div>
 
