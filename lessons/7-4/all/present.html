@@ -30,7 +30,10 @@ header h1{margin:0;align-self:center;padding-left:18px;font-weight:500;font-size
 .slide:fullscreen{border:0;border-radius:0;box-shadow:none;width:100vw;height:100vh;aspect-ratio:auto;justify-content:center}
 footer{max-width:1100px;margin:0 auto;padding:0 20px 30px;font-size:12px;color:#77787b}
 @media(max-width:900px){.stage{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
-</style></head><body>
+</style><script>/*good-voice*/(function(){if(!window.speechSynthesis)return;const S=speechSynthesis,orig=S.speak.bind(S);
+const PREF=[/Google US English/i,/Google UK English Female/i,/Microsoft (Aria|Jenny|Sonia|Libby|Ava|Emma).*(Online|Natural)/i,/(Premium|Enhanced|Natural)/i,/^Samantha/i,/^Daniel/i,/^Karen/i,/^Serena/i,/^Moira/i];
+function best(){const vs=S.getVoices().filter(v=>/^en/i.test(v.lang));for(const r of PREF){const v=vs.find(x=>r.test(x.name));if(v)return v}return null}
+S.speak=function(u){const v=best();if(!v)return;u.voice=v;u.lang=v.lang;if(u.rate>0.95)u.rate=0.95;orig(u)};S.getVoices();})();</script></head><body>
 <header><div class="n">7.4</div><h1>Presentations: Presentation kit</h1><div class="tag">ONLINE PRESENTATION</div></header>
 <div class="wrap"><div class="top"><a href="../../../index.html" style="display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #d0d5e2;border-radius:12px;padding:9px 16px;min-height:44px;font-weight:700;text-decoration:none;box-shadow:0 1px 3px rgba(20,30,60,.08)">🏠 My dashboard</a></div>
 <p class="ins"><b>Give a short presentation on a video call (3–4 minutes).</b> Choose a presentation, read the “Say:” notes and practise. In class: share your screen, click <b>⛶ Full screen</b> and present. Use the phrases from the coursebook (right).</p>
